@@ -169,7 +169,7 @@ The Tauri GUI stack (wry/tao) is not officially supported on FreeBSD.
 | `tar: Cannot exec zstd` | install `zstd` (`apt install zstd`, `apk add zstd`, `pacman -S zstd`) |
 | Gatekeeper refuses to open the app | `xattr -cr` the binary, or use *Open Anyway* in Settings |
 | `twilight: command not found` after a `.deb` install | the package ships the GUI only; use the portable archive for the CLI |
-| APT reports `NO_PUBKEY` | re-import the keyring with the `curl | gpg --dearmor` command above |
+| APT reports `NO_PUBKEY` | re-import the keyring with the `curl` + `gpg --dearmor` command above |
 
 Still stuck? Open an issue with your platform, channel, exact archive name and
 the full error output:

@@ -128,7 +128,7 @@ unsigned repository and warns in the log.
 
 | Symptom | Fix |
 |:--|:--|
-| `NO_PUBKEY` / `The following signatures couldn't be verified` | re-import the key with the `curl | gpg --dearmor` command; check the `signed-by=` path |
+| `NO_PUBKEY` / `The following signatures couldn't be verified` | re-import the key with the `curl` + `gpg --dearmor` command; check the `signed-by=` path |
 | `404 Not Found` on `apt update` | the suite must be one of `stable`, `beta`, `alpha`, `snapshot` |
 | `404` on DNF | `$basearch` must be `x86_64` or `aarch64`; check the channel in `baseurl` |
 | `Hash Sum mismatch` | clear the APT lists (`sudo apt clean && sudo apt update`) — a deploy may have been mid-flight |
