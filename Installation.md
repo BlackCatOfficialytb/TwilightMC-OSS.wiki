@@ -21,6 +21,8 @@ Pick the channel you want first: **Stable** (`vX.Y.Z`), **Star** beta
 | **Linux** x86_64 / aarch64 | WebKitGTK 4.1 + GTK 3 | none |
 | **FreeBSD** | not supported | build from source |
 
+Java runtimes can be discovered from the system or downloaded/installed by the GUI from supported vendors (Adoptium, Mojang, Azul, Liberica, Corretto, Microsoft, GraalVM, OpenLogic) with checksum verification.
+
 On Debian/Ubuntu the GUI runtime is `libwebkit2gtk-4.1-0`; on Fedora/RHEL it is
 `webkit2gtk4.1`. The `.deb`/`.rpm` packages pull these in automatically. The
 CLI is dependency-free on every platform.

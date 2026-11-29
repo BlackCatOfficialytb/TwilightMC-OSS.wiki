@@ -34,7 +34,7 @@ twilight launch 1.21.4
 | `twilight-downloader` | Parallel artifact downloads with SHA-1 verification and staging summaries. |
 | `twilight-cas` | uv-style global content-addressable store with a hardlink → NTFS junction → symlink → copy cascade. Apache-2.0, self-contained, crates.io-ready (`v0.1.0`). |
 | `twilight-horizon` | Clean-room native Horizon integration: release install, prepared-resource schema 7, on-demand Mojang asset store, read-once session hand-over and `horizon-client` launch assembly. |
-| `twilight-runtime` | System JVM discovery (PATH + OS roots + `JAVA_HOME`/Windows registry) and best-JVM selection against required majors. |
+| `twilight-runtime` | System JVM discovery (PATH + OS roots + `JAVA_HOME`/Windows registry), best-JVM selection, and multi-vendor Java JDK/JRE download/install (Adoptium, Mojang, Azul, Liberica, Corretto, Microsoft, GraalVM, OpenLogic) with mandatory checksum verification and zip-slip-safe extraction. |
 | `twilight-launch` | Classpath/argument assembly, natives extraction (7-Zip CLI), asynchronous process spawner, Cleanroom BareBones gate and opt-in JDWP/Mixin debug flags. |
 | `twilight-auth` | Offline v3 UUID profiles, Microsoft OAuth2 device flow (Xbox → XSTS → Minecraft), MSA refresh and sha256-verified authlib-injector. |
 | `twilight-modloader` | Fabric, Quilt, Forge, NeoForge, Legacy Fabric, CleanroomMC, OrnitheMC and LiteLoader profile resolution into composite launch data. |

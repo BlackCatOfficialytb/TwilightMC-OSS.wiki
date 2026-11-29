@@ -41,8 +41,12 @@ twilight launch 1.21.4 --server play.example.org
 # Point the artifact root at a Prism Launcher data directory
 twilight launch 1.21.4 --shared-dir "%APPDATA%\.jdks-dir" --username Alex
 
-# Fixed JVM instead of discovery (PATH scan → OS roots → JAVA_HOME/registry)
+# Fixed JVM instead of discovery (PATH scan -> OS roots -> JAVA_HOME/registry)
 twilight launch latest --java "C:\Program Files\Eclipse Adoptium\jdk-21\bin\java.exe"
+
+# Download/install a managed Java runtime from the GUI (Settings -> Java & Memory):
+# vendors: Adoptium, Mojang, Azul Zulu, BellSoft Liberica, Amazon Corretto,
+# Microsoft OpenJDK, Oracle GraalVM, OpenLogic; checksums are verified before extraction.
 ```
 
 ## Launch flags
@@ -134,7 +138,7 @@ hardlink → NTFS junction → symlink → copy cascade, so instances share
 | **Accounts** | Microsoft device-code sign-in, offline profiles, custom Yggdrasil/Ely.by servers, 3D skin/cape editor |
 | **Modrinth** | searchable browser with 1-click SHA-1-verified installs and pack presets (including OneClient) |
 | **Servers** | create/manage Vanilla, Paper, Purpur, Fabric, Forge, NeoForge, Velocity, PumpkinMC and SteelMC; EULA, `server.properties`, console, metrics, files, backups, Minekube Connect |
-| **Settings** | Java discovery, memory, theme, language, storage root, Horizon release install |
+| **Settings** | Java discovery/download (8 vendors, checksum-verified JDK/JRE install), memory, theme, language, storage root, Horizon release install |
 | **Logs** | live game output, auto-scroll, clear/hide |
 | **Developer** | opt-in 7-click unlock: JDWP attach, Mixin flags, WebView DevTools, CAS/symlink diagnostics |
 

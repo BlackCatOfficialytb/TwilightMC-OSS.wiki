@@ -81,6 +81,13 @@ The Apache-2.0 `twilight-cas` crate ingests blobs into a global SHA-1 store and
 links them with a hardlink → NTFS junction → symlink → copy cascade, so
 instances share `libraries/`, `assets/` and mods without admin rights.
 
+### ☕ Multi-vendor Java downloader
+Settings can download/install verified JDK/JRE runtimes from 8 vendors:
+Adoptium, Mojang, Azul Zulu, BellSoft Liberica, Amazon Corretto, Microsoft
+OpenJDK, Oracle GraalVM, and OpenLogic. Checksums are verified before extraction,
+archives are unpacked with zip-slip guards, and runtimes are probed/registered
+automatically.
+
 ### ♿ Accessibility, themes & localization
 Nine theme presets, Blind Mode with Minecraft Access guidance, Deaf Mode with
 enforced subtitles, and a complete English/Vietnamese Fluent catalogue with a
